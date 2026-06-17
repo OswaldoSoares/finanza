@@ -1,0 +1,25 @@
+# virtual env
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# django
+db.sqlite3
+
+# environment
+.env
+
+# pytest
+.pytest_cache/
+
+# coverage
+.coverage
+
+# editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
