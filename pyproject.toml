@@ -1,0 +1,33 @@
+[project]
+name = "finanza"
+version = "0.1.0"
+description = "Sistema de controle financeiro com importação automática de NFC-e"
+authors = [
+    {name = "Oswaldo Soares",email = "oswaldosoares@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django (>=6.0.6,<7.0.0)",
+    "djangorestframework (>=3.17.1,<4.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "beautifulsoup4 (>=4.15.0,<5.0.0)",
+    "lxml (>=6.1.1,<7.0.0)",
+    "python-decouple (>=3.8,<4.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 79
+
+
+[tool.ruff]
+line-length = 79
+
+
+[tool.pytest.ini_options]
+python_files = ["tests.py", "test_*.py"]
